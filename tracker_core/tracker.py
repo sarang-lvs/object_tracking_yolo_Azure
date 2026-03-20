@@ -1,7 +1,19 @@
 # tracker_core/tracker.py
+
+import torch
+
+# def configure_cpu(num_threads: int = 14):
+#     try:
+#         torch.set_num_interop_threads(2)
+#     except RuntimeError:
+#         pass  # Already started — skip silently, not critical
+
+#     torch.set_num_threads(num_threads)
+
+# tracker_core/tracker.py
+import torch   # ← must keep this import
 import cv2
 import time
-import torch
 import numpy as np
 from ultralytics import YOLO
 from .cpu_config import configure_cpu

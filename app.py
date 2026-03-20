@@ -1,4 +1,14 @@
-# app.py  ── WebRTC webcam version
+
+import torch
+# torch.set_num_interop_threads(2)   # Must be before ANY torch operations
+torch.set_num_threads(14)
+
+# NOW import everything else
+# import cv2
+# import numpy as np
+from fastapi import FastAPI
+
+
 import av
 import cv2
 import time
